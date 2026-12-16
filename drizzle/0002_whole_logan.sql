@@ -1,0 +1,1 @@
+ALTER TABLE `analysis_history` MODIFY COLUMN `resultJson` mediumtext NOT NULL;
